@@ -10,7 +10,7 @@ export default function SearchFilter({ query, onQueryChange, category, onCategor
       <div className="relative w-full md:max-w-md">
         <svg
           viewBox="0 0 24 24"
-          className="pointer-events-none absolute left-4 top-1/2 size-5 -transtone-y-1/2 fill-none stroke-stone-500"
+          className="pointer-events-none absolute left-4 top-1/2 size-5 -translate-y-1/2 fill-none stroke-stone-500"
           strokeWidth="2"
           strokeLinecap="round"
           aria-hidden="true"
