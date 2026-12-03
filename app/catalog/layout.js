@@ -17,12 +17,18 @@ export default function CatalogLayout({ children }) {
             <Link href="/catalog" className="font-semibold text-white">Catalog</Link>
           </p>
           <div className="flex items-center gap-2 text-xs">
-            <span className="rounded-full bg-accent/15 px-3 py-1 font-semibold text-accent">
+            <Link
+              href="/catalog?category=Movie"
+              className="rounded-full bg-accent/15 px-3 py-1 font-semibold text-accent transition hover:bg-accent/30"
+            >
               {movieCount} Movie
-            </span>
-            <span className="rounded-full bg-electric/15 px-3 py-1 font-semibold text-electric">
+            </Link>
+            <Link
+              href="/catalog?category=Anime"
+              className="rounded-full bg-electric/15 px-3 py-1 font-semibold text-electric transition hover:bg-electric/30"
+            >
               {animeCount} Anime
-            </span>
+            </Link>
             <Link href="/favorites" className="rounded-full border border-white/15 px-3 py-1 font-semibold text-stone-300 transition hover:bg-white/10">
               Favorites
             </Link>

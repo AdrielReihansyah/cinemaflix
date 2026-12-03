@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import CatalogExplorer from "@/components/CatalogExplorer";
 import { movies } from "@/data/movies";
 
@@ -14,7 +15,9 @@ export default function CatalogPage() {
       <p className="mb-10 mt-3 max-w-2xl text-stone-400">
         Temukan film dan anime favoritmu. Gunakan pencarian atau filter kategori untuk menyaring daftar.
       </p>
-      <CatalogExplorer movies={movies} />
+      <Suspense>
+        <CatalogExplorer movies={movies} />
+      </Suspense>
     </div>
   );
 }

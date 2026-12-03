@@ -1,5 +1,6 @@
 "use client";
 
+import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import MovieCard from "./MovieCard";
 import SearchFilter from "./SearchFilter";
@@ -7,8 +8,9 @@ import SearchFilter from "./SearchFilter";
 // Client Component yang menyimpan state pencarian dan filter kategori.
 // Data `movies` dikirim dari Server Component (app/catalog/page.js) lewat props.
 export default function CatalogExplorer({ movies }) {
+  const searchParams = useSearchParams();
   const [query, setQuery] = useState("");
-  const [category, setCategory] = useState("All");
+  const [category, setCategory] = useState(searchParams.get("category") ?? "All");
 
   const keyword = query.trim().toLowerCase();
 
